@@ -29,7 +29,7 @@ The items array can handle one or more item. In order for a item to display corr
 
 ```
 {
-    "fieldType": "multiple-choice-input",
+    "fieldType": "", // single-choice-input or multiple-choice-input
     "name": string,
     "label": string,
     "choices": [
