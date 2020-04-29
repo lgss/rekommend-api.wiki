@@ -1,9 +1,12 @@
 ## General
 
+### Home (including styling)
+
+### Positive outcome
+
 ## Journey
 
 ### Structure
-
 An journey is made up of one or more pages and needs to be formatted as follows;
 ```
 {
@@ -22,11 +25,9 @@ title | This will appear at the top of each page
 items | An array of item objects that will populate as items on a page
 
 ### Field types
-
 The items array can handle one or more item. In order for a item to display correctly it needs to be added to the items array using one of the following structures;
 
 #### Choice (Multiple & Single)
-
 ```
 {
     "fieldType": "", // single-choice-input or multiple-choice-input
@@ -54,7 +55,6 @@ includeTags | Used to match against a users response tags. If a match is found t
 excludeTags | Used to match against a users response tags. If a match is found the item should be excluded
 
 #### Single line input
-
 ```
 {
     "fieldType": "small-text-input",
