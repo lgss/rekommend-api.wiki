@@ -25,34 +25,7 @@ items | An array of item objects that will populate as items on a page
 
 The items array can handle one or more item. In order for a item to display correctly it needs to be added to the items array using one of the following structures;
 
-##### Single choice
-```
-{
-    "fieldType": "single-choice-input",
-    "name": string,
-    "label": string,
-    "choices": [
-                   {
-                       "value": string,
-                       "tags":[]
-                   },
-    "includeTags": [],
-    "excludeTags": []
-    ]
-}
-```
-Attribute | Info
---- | ---
-fieldType | Signifies the type of field is displayed on the UI
-name | A unique name for the item
-label | The content of the item that is displayed on the UI
-choices | An array of objects that can be selected as a response
-value | The content of the response for a given choice that is displayed on the UI
-tags | An array of strings for a given choice that will be used to match against resources
-includeTags | Used to match against a users response tags. If a match is found the item should be included
-excludeTags | Used to match against a users response tags. If a match is found the item should be excluded
-
-#### Multiple choice
+#### Choice (Multiple & Single)
 
 ```
 {
