@@ -17,6 +17,18 @@ title | The title of the application, used globally
 primary | The primary colour (defined as a hex) of the application, used globally
 
 ### Positive outcome
+#### Structure
+ formatted as follows;
+```
+{
+    "content": string,
+    "title": string
+}
+```
+Attribute | Info
+--- | ---
+content | The content to be displayed on the home page.
+title | The title of the application, used globally
 
 ## Journey
 
