@@ -1,6 +1,20 @@
 ## General
 
 ### Home (including styling)
+#### Structure
+ formatted as follows;
+```
+{
+    "landing": string,
+    "title": string,
+    "primary": string
+}
+```
+Attribute | Info
+--- | ---
+landing | The content to be displayed on the home page.
+title | The title of the application, used globally
+primary | The primary colour (defined as a hex) of the application, used globally
 
 ### Positive outcome
 
