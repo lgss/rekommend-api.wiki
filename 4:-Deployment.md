@@ -1,4 +1,4 @@
-## Command line deployment
+## Command line deployment using aws cli
 
 ### Packaging
 
