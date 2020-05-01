@@ -36,12 +36,19 @@ title | The title of the application, used globally
 An journey is made up of one or more pages and needs to be formatted as follows;
 ```
 {
-    "pages": [
-        {
-            "title": string,
-            "items": []
-        }
-    ]
+    "id": string,
+    "label": string,
+    "parent": string,
+    "doc": {
+        "pages": [
+            {
+                "title": string,
+                "items": []
+            }
+        ]
+    },
+    "type": string,
+    "createdAt": string
 }
 ```
 Attribute | Info
