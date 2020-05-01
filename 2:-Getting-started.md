@@ -9,4 +9,4 @@
 ## Running locally
 * run `sam local start-api` on the command line whilst in the project folder
 
-*This project isn't currently configured to run locally and will return an error when the endpoint is called*
+*This will start a local instance of the API however the service will error when calls are made as the serverless functions and database are not currently configured to work with this service*
