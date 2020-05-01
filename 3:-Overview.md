@@ -53,15 +53,15 @@ An journey is made up of one or more pages and needs to be formatted as follows;
 ```
 Attribute | Info
 --- | ---
-id    | a unique identity for each journey
-label | name of the journey displayed in the player
-parent | used to group journeys when displayed in the player
-doc   | Attribute holding page array
+id    | A unique identity for each journey
+label | The display name for a given journey
+parent | Identifier used to group journeys
+doc   | An object attribute holding pages
 pages | An array of page objects
-title | This will appear at the top of each page
-items | An array of item objects that will populate as items on a page
-type  | Use to filter the type of 
-createdAt | A marker for creation
+title | The display name for a given page
+items | An array of field type objects
+type  | used to assist database queries
+createdAt | A datetime stamp for record creation
 
 ### Field types
 The items array can handle one or more item. In order for a item to display correctly it needs to be added to the items array using one of the following structures;
