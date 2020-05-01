@@ -33,7 +33,7 @@ title | The title of the application, used globally
 ## Journey
 
 ### Structure
-An journey is made up of one or more pages and needs to be formatted as follows;
+An journey is made up of one or more pages and is formatted as follows;
 ```
 {
     "id": string,
@@ -112,18 +112,27 @@ placeholder | Helpful content that will be rendered inside the response input wh
 ## Resource
 
 ### Structure
-The resources array is filled with resource objects that should be formatted as follow;
+An resource is made up of one or more pages and is formatted as follows;
 ```
 {
-    "name": string,
-    "content": string,
-    "includeTags": [],
-    "excludeTags": []
+    "id": string,
+    "doc": {
+        "name": string,
+        "content": string,
+        "includeTags": [],
+        "excludeTags": []
+    },
+    "type": string,
+    "createdAt": string
 }
 ```
 Attribute | Info
 --- | ---
-Name | The name of the resource to be displayed as the resource heading
-Content | Information about the resource that will be displayed under the heading
+id    | A unique identity for each resource
+doc   | An object attribute holding information about the resource
+Name | The display name of a given resource
+Content | Information about the resource
 includeTags | Used to match against a users response tags. If a match is found the resource should be included
 excludeTags | Used to match against a users response tags. If a match is found the resource should be excluded
+type  | used to assist database queries
+createdAt | A datetime stamp for record creation
