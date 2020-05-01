@@ -130,8 +130,8 @@ Attribute | Info
 --- | ---
 id    | A unique identity for each resource
 doc   | An object attribute holding information about the resource
-Name | The display name of a given resource
-Content | Information about the resource
+name | The display name of a given resource
+content | Information about the resource
 includeTags | Used to match against a users response tags. If a match is found the resource should be included
 excludeTags | Used to match against a users response tags. If a match is found the resource should be excluded
 type  | used to assist database queries
