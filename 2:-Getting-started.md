@@ -7,6 +7,14 @@
 * click `select folder` on the pop up file explorer
 
 ## Running locally
-* run `sam local start-api` on the command line whilst in the project folder
+* Run `sam build` on the command line whilst in the project folder
+* Create a local environment variable json file e.g. local-env.json, and use it to specify the DynamoDB table you want your local instance to connect to:
+```
+{
+    "Parameters": {
+        "TABLE_NAME": "rekommend-dev-Table-WAOZIKOZVYEY"
+    }
+}
+```
+* Start the local instance with the command `sam local start-api --env-vars local-env.json`
 
-*This will start a local instance of the API however the service will error when calls are made as the serverless functions and database are not currently configured to work with this service*
